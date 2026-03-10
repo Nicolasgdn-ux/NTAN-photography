@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Nathaniel Tan Photography — Award-winning photographer in Perth, Western Australia. Specialising in weddings, portraits, branding and family photography." />
+    <title>Nathaniel Tan Photography | Perth Photographer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-logo">
+                <span class="loader-n">N</span><span class="loader-t">T</span><span class="loader-an">an</span>
+            </div>
+            <div class="loader-bar-wrap">
+                <div class="loader-bar" id="loader-bar"></div>
+            </div>
+            <span class="loader-label">Curating your experience…</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo">
+            <span class="nav-logo-text">NATHANIEL TAN</span>
+            <span class="nav-logo-sub">PHOTOGRAPHY</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#pricing" class="nav-link">Investment</a></li>
+            <li><a href="#testimonials" class="nav-link">Stories</a></li>
+            <li><a href="#contact" class="nav-link nav-cta">Book Now</a></li>
+        </ul>
+        <button class="nav-burger" id="nav-burger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Close">
+            <i class="fa fa-times"></i>
+        </button>
+        <ul class="mobile-menu-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#pricing">Investment</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#contact">Book Now</a></li>
+        </ul>
+        <div class="mobile-menu-social">
+            <a href="https://www.instagram.com/ntanphotography/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/ntanphotography/" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://static.wixstatic.com/media/075358_c339f25326c848a783e231b71aaf747d~mv2.jpg/v1/fill/w_1960,h_1566,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/075358_c339f25326c848a783e231b71aaf747d~mv2.jpg"
+                alt="Hero" class="hero-img" id="hero-img" />
+            <div class="hero-overlay"></div>
+            <div class="hero-noise"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow reveal-up">
+                <span class="hero-eyebrow-line"></span>
+                Perth, Western Australia
+                <span class="hero-eyebrow-line"></span>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="hero-title-word reveal-up" data-delay="0.1">Capture</span>
+                <span class="hero-title-italic reveal-up" data-delay="0.25">Every</span>
+                <span class="hero-title-word reveal-up" data-delay="0.4">Moment</span>
+            </h1>
+
+            <p class="hero-desc reveal-up" data-delay="0.55">Award-winning photography that turns your most cherished
+                moments<br>into timeless visual art.</p>
+
+            <div class="hero-actions reveal-up" data-delay="0.7">
+                <a href="#contact" class="btn btn-gold">Book a Session</a>
+                <a href="#gallery" class="btn btn-ghost">View Portfolio</a>
+            </div>
+        </div>
+
+        <div class="hero-stats">
+            <div class="hero-stat reveal-up" data-delay="0.8">
+                <div class="stat-value"><span class="stat-number" data-target="5000">0</span><span
+                        class="stat-plus">+</span></div>
+                <span class="stat-label">Hours Shot</span>
+            </div>
+            <div class="hero-stat reveal-up" data-delay="0.9">
+                <div class="stat-value"><span class="stat-number" data-target="72">0</span><span
+                        class="stat-plus">hr</span></div>
+                <span class="stat-label">Delivery</span>
+            </div>
+            <div class="hero-stat reveal-up" data-delay="1.0">
+                <div class="stat-value"><span class="stat-number" data-target="10">0</span><span
+                        class="stat-plus">+</span></div>
+            </div>
+
+            <div class="hero-scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+
+            <!-- floating award badge -->
+            <div class="hero-award reveal-up" data-delay="1.1">
+                <i class="fa fa-award"></i>
+                <span>International<br>Award Winner</span>
+            </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ ABOUT ══════════════════════════════════ -->
+    <section class="about" id="about">
+        <div class="about-media">
+            <div class="about-img-wrap">
+                <img src="https://static.wixstatic.com/media/075358_04387558a1284b35b8b56da6b9dd082d~mv2.jpg/v1/fill/w_562,h_750,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/075358_04387558a1284b35b8b56da6b9dd082d~mv2.jpg"
+                    alt="Nathaniel Tan" class="about-img reveal-img" />
+                <div class="about-img-frame"></div>
+            </div>
+            <div class="about-badge reveal-up">
+                <i class="fa-solid fa-camera-retro"></i>
+                <span>Perth's<br>Trusted<br>Photographer</span>
+            </div>
+        </div>
+
+        <div class="about-text">
+            <span class="section-label reveal-up">About Nat</span>
+            <h2 class="section-title reveal-up">Your Story,<br><em>Told Beautifully</em></h2>
+            <p class="about-body reveal-up">My name is Nathaniel — most call me <strong>Nat</strong>. Through my lens, I
+                am passionate about photographing your special moments against the stunning backdrops of Perth, Western
+                Australia.</p>
+            <p class="about-body reveal-up">Each photograph I take reflects not only the beauty of the surroundings but
+                also the <em>emotion and significance of the occasion</em>. My mission is to create lasting memories
+                that tell your unique story and resonate deeply with your heart.</p>
+
+            <ul class="about-highlights reveal-up">
+                <li><i class="fa fa-check"></i> International award-winning portrait photographer</li>
+                <li><i class="fa fa-check"></i> 10+ years as a professional wedding celebrant</li>
+                <li><i class="fa fa-check"></i> 72-hour guaranteed gallery delivery</li>
+                <li><i class="fa fa-check"></i> Mobile studio — we come to you</li>
+            </ul>
+
+            <a href="#contact" class="btn btn-gold reveal-up">Work With Nat</a>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════ SERVICES ════════════════════════════════ -->
+    <section class="services" id="services">
+        <div class="services-header">
+            <span class="section-label reveal-up">What We Offer</span>
+            <h2 class="section-title reveal-up">Photography<br><em>Services</em></h2>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card reveal-up" data-delay="0">
+                <div class="service-card-img">
+                    <img src="https://static.wixstatic.com/media/075358_e1f0ffa1803048bab0eec81b77df24f5~mv2.jpg/v1/crop/x_932,y_0,w_3319,h_3888/fill/w_572,h_670,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/tarahrobbie-171.jpg"
+                        alt="Wedding Photography" />
+                </div>
+                <div class="service-card-content">
+                    <span class="service-card-number">01</span>
+                    <h3 class="service-card-title">Wedding Photography</h3>
+                    <p class="service-card-desc">Full-day wedding documentation with 72-hour delivery. Award-winning
+                        vision, 5000+ hours of experience.</p>
+                    <span class="service-card-price">From $950</span>
+                    <a href="#pricing" class="service-card-link">View Packages <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="service-card reveal-up" data-delay="0.1">
+                <div class="service-card-img">
+                    <img src="https://static.wixstatic.com/media/075358_53b1310c1c77490a9cc8c12d588c3d4b~mv2.jpg/v1/fill/w_572,h_670,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/P7100070.jpg"
+                        alt="Personal Branding" />
+                </div>
+                <div class="service-card-content">
+                    <span class="service-card-number">02</span>
+                    <h3 class="service-card-title">Personal Branding</h3>
+                    <p class="service-card-desc">LinkedIn headshots and professional brand visuals. Mobile studio — we
+                        come to your office or event.</p>
+                    <span class="service-card-price">From $199</span>
+                    <a href="#contact" class="service-card-link">Get a Quote <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="service-card reveal-up" data-delay="0.2">
+                <div class="service-card-img">
+                    <img src="https://static.wixstatic.com/media/075358_d653bfd2c452496cbe785dc95e203b02~mv2.jpg/v1/crop/x_0,y_280,w_3456,h_4048/fill/w_572,h_670,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/PB070840.jpg"
+                        alt="Family Photography" />
+                </div>
+                <div class="service-card-content">
+                    <span class="service-card-number">03</span>
+                    <h3 class="service-card-title">Family & Portraits</h3>
+                    <p class="service-card-desc">Cherish your family legacy with outdoor sessions across Perth's most
+                        stunning locations.</p>
+                    <span class="service-card-price">From $550</span>
+                    <a href="#contact" class="service-card-link">Get a Quote <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="service-card reveal-up" data-delay="0.3">
+                <div class="service-card-img">
+                    <img src="https://static.wixstatic.com/media/075358_9f6e9bad0a2b46ed97604fe6c0cc574c~mv2.jpg/v1/crop/x_932,y_0,w_3319,h_3888/fill/w_572,h_670,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/NTP21504.jpg"
+                        alt="Surprise Proposals" />
+                </div>
+                <div class="service-card-content">
+                    <span class="service-card-number">04</span>
+                    <h3 class="service-card-title">Surprise Proposals</h3>
+                    <p class="service-card-desc">We secretly capture the magic of the most important question. Perfect,
+                        candid, unforgettable.</p>
+                    <span class="service-card-price">From $650</span>
+                    <a href="#contact" class="service-card-link">Plan in Secret <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Service tags strip -->
+        <div class="services-tags reveal-up">
+            <span>Couples</span><span>Maternity</span><span>Boudoir</span><span>Corporate</span><span>Sports</span><span>Events</span><span>Newborn</span><span>Birthday</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ GALLERY ════════════════════════════════ -->
+    <section class="gallery" id="gallery">
+        <div class="gallery-header">
+            <span class="section-label reveal-up">Portfolio</span>
+            <h2 class="section-title reveal-up">Moments <em>Preserved</em></h2>
+            <p class="gallery-subtext reveal-up">A glimpse into real sessions — every image tells a genuine story.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-item--tall reveal-img">
+                <img src="https://static.wixstatic.com/media/45a810ffbb204e8f8888d7e9fc21dcda.jpg/v1/fill/w_784,h_1200,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/45a810ffbb204e8f8888d7e9fc21dcda.jpg"
+                    alt="Wedding Portrait" />
+                <div class="gallery-item-overlay"><span>Wedding</span></div>
+            </div>
+            <div class="gallery-item reveal-img" data-delay="0.1">
+                <img src="https://static.wixstatic.com/media/075358_53b1310c1c77490a9cc8c12d588c3d4b~mv2.jpg/v1/fill/w_572,h_570,al_c,q_85,enc_avif,quality_auto/P7100070.jpg"
+                    alt="Branding" />
+                <div class="gallery-item-overlay"><span>Branding</span></div>
+            </div>
+            <div class="gallery-item reveal-img" data-delay="0.15">
+                <img src="https://static.wixstatic.com/media/075358_d653bfd2c452496cbe785dc95e203b02~mv2.jpg/v1/crop/x_0,y_280,w_3456,h_3456/fill/w_572,h_570,al_c,q_85,enc_avif,quality_auto/PB070840.jpg"
+                    alt="Family" />
+                <div class="gallery-item-overlay"><span>Family</span></div>
+            </div>
+            <div class="gallery-item gallery-item--wide reveal-img" data-delay="0.2">
+                <img src="https://static.wixstatic.com/media/11062b_be1c5a6d7c954c13915adf5a80c5b058~mv2_d_5682_3780_s_4_2.jpg/v1/fill/w_1140,h_570,al_c,q_85,enc_avif,quality_auto/11062b_be1c5a6d7c954c13915adf5a80c5b058.jpg"
+                    alt="Wedding" />
+                <div class="gallery-item-overlay"><span>Wedding</span></div>
+            </div>
+            <div class="gallery-item gallery-item--tall reveal-img" data-delay="0.25">
+                <img src="https://static.wixstatic.com/media/075358_04387558a1284b35b8b56da6b9dd082d~mv2.jpg/v1/fill/w_562,h_1200,al_c,q_85,enc_avif,quality_auto/075358_04387558a1284b35b8b56da6b9dd082d~mv2.jpg"
+                    alt="Portrait" />
+                <div class="gallery-item-overlay"><span>Portrait</span></div>
+            </div>
+            <div class="gallery-item reveal-img" data-delay="0.3">
+                <img src="https://static.wixstatic.com/media/075358_e1f0ffa1803048bab0eec81b77df24f5~mv2.jpg/v1/crop/x_932,y_0,w_3319,h_3319/fill/w_572,h_570,al_c,q_85,enc_avif,quality_auto/tarahrobbie-171.jpg"
+                    alt="Couples" />
+                <div class="gallery-item-overlay"><span>Couples</span></div>
+            </div>
+            <div class="gallery-item reveal-img" data-delay="0.35">
+                <img src="https://static.wixstatic.com/media/075358_9f6e9bad0a2b46ed97604fe6c0cc574c~mv2.jpg/v1/crop/x_932,y_0,w_3319,h_3319/fill/w_572,h_570,al_c,q_85,enc_avif,quality_auto/NTP21504.jpg"
+                    alt="Proposal" />
+                <div class="gallery-item-overlay"><span>Proposal</span></div>
+            </div>
+            <div class="gallery-item reveal-img" data-delay="0.4">
+                <img src="https://static.wixstatic.com/media/11062b_5d7d9dd420464c2f90055f3045ab5b4f~mv2.jpg/v1/fill/w_572,h_570,al_c,q_85,enc_avif,quality_auto/11062b_5d7d9dd420464c2f90055f3045ab5b4f.jpg"
+                    alt="Wedding Detail" />
+                <div class="gallery-item-overlay"><span>Wedding</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════ WHY US ══════════════════════════════════ -->
+    <section class="why">
+        <div class="why-header">
+            <span class="section-label reveal-up">Why Choose Nat</span>
+            <h2 class="section-title reveal-up">The Difference <em>You'll Feel</em></h2>
+        </div>
+        <div class="why-grid">
+            <div class="why-card reveal-up" data-delay="0">
+                <div class="why-card-icon"><i class="fa fa-bolt"></i></div>
+                <h3>72-Hour Delivery</h3>
+                <p>Your complete gallery delivered within 72 hours — not months. Relive your memories while they're
+                    still vivid.</p>
+            </div>
+            <div class="why-card reveal-up" data-delay="0.1">
+                <div class="why-card-icon"><i class="fa fa-award"></i></div>
+                <h3>Award-Winning Eye</h3>
+                <p>International award-winning photographer with 5000+ hours behind the lens. Flawless results, every
+                    time.</p>
+            </div>
+            <div class="why-card reveal-up" data-delay="0.2">
+                <div class="why-card-icon"><i class="fa fa-handshake"></i></div>
+                <h3>We Plan Together</h3>
+                <p>Every booking includes a pre-shoot consultation and coaching session so you look and feel confident.
+                </p>
+            </div>
+            <div class="why-card reveal-up" data-delay="0.3">
+                <div class="why-card-icon"><i class="fa fa-print"></i></div>
+                <h3>Print-Ready Images</h3>
+                <p>High-resolution, retouched images delivered in full quality — ready to frame, share, or enlarge
+                    forever.</p>
+            </div>
+            <div class="why-card reveal-up" data-delay="0.4">
+                <div class="why-card-icon"><i class="fa fa-van-shuttle"></i></div>
+                <h3>Mobile Studio</h3>
+                <p>We bring the studio to you. Our fully equipped mobile portrait studio comes to your office or venue.
+                </p>
+            </div>
+            <div class="why-card reveal-up" data-delay="0.5">
+                <div class="why-card-icon"><i class="fa fa-shield-heart"></i></div>
+                <h3>Secure Gallery</h3>
+                <p>All images hosted on a private, secure online gallery — easy to download and share with loved ones.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════ PRICING ════════════════════════════════ -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-header">
+            <span class="section-label reveal-up">Investment</span>
+            <h2 class="section-title reveal-up">2026 Wedding<br><em>Packages</em></h2>
+            <p class="pricing-subtext reveal-up">Transparent pricing, no hidden fees. Every package includes planning
+                session + pre-wedding shoot.</p>
+        </div>
+
+        <!-- Photo Only -->
+        <div class="pricing-group">
+            <h3 class="pricing-group-title reveal-up"><i class="fa fa-camera"></i> Photography Only</h3>
+            <div class="pricing-cards">
+                <div class="pricing-card reveal-up" data-delay="0">
+                    <span class="pricing-card-tag">Intimate</span>
+                    <h4>2-Hour Package</h4>
+                    <p class="pricing-card-ideal">Perfect for Registry / Elopements</p>
+                    <div class="pricing-card-price"><span>$950</span></div>
+                    <ul>
+                        <li><i class="fa fa-check"></i>Wedding Day Flow Planning</li>
+                        <li><i class="fa fa-check"></i>Pre-Wedding Mini Session</li>
+                        <li><i class="fa fa-check"></i>200+ Images Delivered</li>
+                        <li><i class="fa fa-check"></i>Print-Ready Images</li>
+                        <li><i class="fa fa-check"></i>Secure Online Gallery</li>
+                        <li><i class="fa fa-check"></i>72hr Turnaround</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-ghost">Enquire</a>
+                </div>
+                <div class="pricing-card pricing-card--featured reveal-up" data-delay="0.1">
+                    <span class="pricing-card-tag pricing-card-tag--gold">Most Popular</span>
+                    <h4>5-Hour Package</h4>
+                    <p class="pricing-card-ideal">The Signature Experience</p>
+                    <div class="pricing-card-price"><span>$2,450</span></div>
+                    <ul>
+                        <li><i class="fa fa-check"></i>Wedding Day Flow Planning</li>
+                        <li><i class="fa fa-check"></i>Pre-Wedding Mini Session</li>
+                        <li><i class="fa fa-check"></i>400+ Images Delivered</li>
+                        <li><i class="fa fa-check"></i>Print-Ready Images</li>
+                        <li><i class="fa fa-check"></i>Secure Online Gallery</li>
+                        <li><i class="fa fa-check"></i>72hr Turnaround</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-gold">Enquire</a>
+                </div>
+                <div class="pricing-card reveal-up" data-delay="0.2">
+                    <span class="pricing-card-tag">Full Day</span>
+                    <h4>8-Hour Package</h4>
+                    <p class="pricing-card-ideal">Complete Story Documentation</p>
+                    <div class="pricing-card-price"><span>$3,450</span></div>
+                    <ul>
+                        <li><i class="fa fa-check"></i>Wedding Day Flow Planning</li>
+                        <li><i class="fa fa-check"></i>Pre-Wedding Mini Session</li>
+                        <li><i class="fa fa-check"></i>600+ Images Delivered</li>
+                        <li><i class="fa fa-check"></i>Print-Ready Images</li>
+                        <li><i class="fa fa-check"></i>Secure Online Gallery</li>
+                        <li><i class="fa fa-check"></i>72hr Turnaround</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-ghost">Enquire</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photo + Video -->
+        <div class="pricing-group">
+            <h3 class="pricing-group-title reveal-up"><i class="fa fa-film"></i> Photo + Video Bundles</h3>
+            <div class="pricing-cards">
+                <div class="pricing-card reveal-up" data-delay="0">
+                    <span class="pricing-card-tag">2 Hours</span>
+                    <h4>Intimate Bundle</h4>
+                    <p class="pricing-card-ideal">Photos + RAW footage + Highlights</p>
+                    <div class="pricing-card-price"><span>$1,999</span></div>
+                    <ul>
+                        <li><i class="fa fa-check"></i>200+ Images</li>
+                        <li><i class="fa fa-check"></i>All RAW Video on SD Card</li>
+                        <li><i class="fa fa-check"></i>3–5 Min Highlights Video</li>
+                        <li><i class="fa fa-check"></i>72hr Photo Turnaround</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-ghost">Enquire</a>
+                </div>
+                <div class="pricing-card pricing-card--featured reveal-up" data-delay="0.1">
+                    <span class="pricing-card-tag pricing-card-tag--gold">Best Value</span>
+                    <h4>Signature Bundle</h4>
+                    <p class="pricing-card-ideal">5 Hours — Photos + Video</p>
+                    <div class="pricing-card-price"><span>$4,400</span></div>
+                    <ul>
+                        <li><i class="fa fa-check"></i>400+ Images</li>
+                        <li><i class="fa fa-check"></i>All RAW Video on SD Card</li>
+                        <li><i class="fa fa-check"></i>3–5 Min Highlights Video</li>
+                        <li><i class="fa fa-check"></i>72hr Photo Turnaround</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-gold">Enquire</a>
+                </div>
+                <div class="pricing-card reveal-up" data-delay="0.2">
+                    <span class="pricing-card-tag">Full Day</span>
+                    <h4>Storyteller Bundle</h4>
+                    <p class="pricing-card-ideal">8 Hours — Complete Coverage</p>
+                    <div class="pricing-card-price"><span>$6,200</span></div>
+                    <ul>
+                        <li><i class="fa fa-check"></i>600+ Images</li>
+                        <li><i class="fa fa-check"></i>All RAW Video on SD Card</li>
+                        <li><i class="fa fa-check"></i>3–5 Min Highlights Video</li>
+                        <li><i class="fa fa-check"></i>72hr Photo Turnaround</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-ghost">Enquire</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="pricing-footer reveal-up">Custom packages available — <a href="#contact">let's chat</a> about your
+            vision.</p>
+    </section>
+
+    <!-- ═══════════════════════════════ TESTIMONIALS ═══════════════════════════════ -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-bg-text" aria-hidden="true">Stories</div>
+        <div class="testimonials-header">
+            <span class="section-label reveal-up">Client Love</span>
+            <h2 class="section-title reveal-up">What Couples<br><em>Are Saying</em></h2>
+        </div>
+
+        <div class="swiper testimonials-swiper reveal-up">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fa fa-quote-left"></i></div>
+                        <p class="testimonial-text">"My partner Minna and I had an absolutely amazing experience! From
+                            our initial consultation to the wedding day itself, Nat was consistent, professional, and
+                            great with communication. His personality and photography are truly awesome — I would highly
+                            recommend him, especially for weddings."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                            <span class="testimonial-name">Alex Cooke</span>
+                            <span class="testimonial-role">Wedding Client</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fa fa-quote-left"></i></div>
+                        <p class="testimonial-text">"We hired Nathaniel for our wedding and he was very easy to get
+                            along with, interacting brilliantly with our guests. The quality of photography was
+                            excellent — many guests commented on what a great photographer he was. Funny, engaging, and
+                            showed real experience and professionalism."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                            <span class="testimonial-name">Robert Hendrie</span>
+                            <span class="testimonial-role">Wedding Client</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fa fa-quote-left"></i></div>
+                        <p class="testimonial-text">"My husband Cliff and I had the absolute pleasure of having
+                            Nathaniel as our wedding photographer. Professional, friendly, fun — and all our guests were
+                            raving about him. He suited us perfectly. Photos are beyond what we expected, and he guided
+                            us through our day seamlessly."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                    class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                            <span class="testimonial-name">Jaime Young</span>
+                            <span class="testimonial-role">Wedding Client</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="swiper-pagination testimonials-pagination"></div>
+        </div>
+
+        <div class="testimonials-award reveal-up">
+            <img src="https://static.wixstatic.com/media/075358_e7593bec6aee4716a4f64efeb8c83978~mv2.jpeg/v1/fill/w_131,h_98,al_c,enc_avif,quality_auto/075358_e7593bec6aee4716a4f64efeb8c83978~mv2.jpeg"
+                alt="Wedding Diaries Award" />
+            <div>
+                <strong>Wedding Diaries Award</strong>
+                <span>Recognised among Perth's best<br>wedding photographers</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ CONTACT ════════════════════════════════ -->
+    <section class="contact" id="contact">
+        <div class="contact-left">
+            <span class="section-label reveal-up">Get In Touch</span>
+            <h2 class="section-title reveal-up">Let's Create<br><em>Something Beautiful</em></h2>
+            <p class="contact-desc reveal-up">I would love to hear about your vision. Whether it's an intimate session
+                at your favourite Perth spot or a full-day wedding, let's make it unforgettable.</p>
+
+            <ul class="contact-info reveal-up">
+                <li>
+                    <i class="fa fa-phone"></i>
+                    <a href="tel:+610422865329">+61 (0) 422 865 329</a>
+                </li>
+                <li>
+                    <i class="fa fa-envelope"></i>
+                    <a href="mailto:info@ntanphotography.com">info@ntanphotography.com</a>
+                </li>
+                <li>
+                    <i class="fa fa-location-dot"></i>
+                    <span>Perth, Western Australia</span>
+                </li>
+            </ul>
+
+            <div class="contact-socials reveal-up">
+                <a href="https://www.instagram.com/ntanphotography/" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/ntanphotography/" target="_blank" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://share.google/4oFPI2Wx2sG33rEHP" target="_blank" aria-label="Google Business">
+                    <i class="fab fa-google"></i>
+                </a>
+                <a href="https://wa.me/610422865329" target="_blank" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-right reveal-up">
+            <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name *</label>
+                        <input type="text" id="first-name" name="first_name" required placeholder="Jane" />
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name *</label>
+                        <input type="text" id="last-name" name="last_name" required placeholder="Smith" />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="jane@example.com" />
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+61 400 000 000" />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="service">Type of Photography *</label>
+                    <select id="service" name="service" required>
+                        <option value="" disabled selected>Select a service…</option>
+                        <option>Wedding Photography</option>
+                        <option>Photo + Video Bundle</option>
+                        <option>Personal Branding / Headshots</option>
+                        <option>Family Photography</option>
+                        <option>Surprise Proposal</option>
+                        <option>Maternity</option>
+                        <option>Boudoir</option>
+                        <option>Corporate / Events</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Booking Date</label>
+                    <input type="date" id="date" name="date" />
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell Me About Your Vision</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="Share a little about your event, location ideas, or what you're hoping for…"></textarea>
+                </div>
+                <button type="submit" class="btn btn-gold btn-full">
+                    <span>Send Enquiry</span>
+                    <i class="fa fa-arrow-right"></i>
+                </button>
+                <p class="form-note">I typically respond within 24 hours.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ FOOTER ════════════════════════════════ -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="footer-logo">NATHANIEL TAN</span>
+                <span class="footer-logo-sub">PHOTOGRAPHY</span>
+                <p>Creating timeless visual art from your most cherished moments in Perth, Western Australia.</p>
+                <p class="footer-abn">ABN 34 812 122 621</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Wedding Photography</a></li>
+                    <li><a href="#services">Personal Branding</a></li>
+                    <li><a href="#services">Family Portraits</a></li>
+                    <li><a href="#services">Surprise Proposals</a></li>
+                    <li><a href="#services">Maternity &amp; Newborn</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Nat</a></li>
+                    <li><a href="#gallery">Portfolio</a></li>
+                    <li><a href="#pricing">Investment</a></li>
+                    <li><a href="#testimonials">Client Stories</a></li>
+                    <li><a href="#contact">Book a Session</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>Connect</h4>
+                <ul class="footer-social-list">
+                    <li><a href="https://www.instagram.com/ntanphotography/" target="_blank"><i
+                                class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="https://www.facebook.com/ntanphotography/" target="_blank"><i
+                                class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="https://share.google/4oFPI2Wx2sG33rEHP" target="_blank"><i class="fab fa-google"></i>
+                            Google Business</a></li>
+                    <li><a href="https://wa.me/610422865329" target="_blank"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Nathaniel Tan Photography, Perth, Western Australia. All rights reserved.</span>
+            <a href="#hero" class="footer-back-top" aria-label="Back to top"><i class="fa fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
